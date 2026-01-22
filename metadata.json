@@ -1,0 +1,7 @@
+{
+  "name": "SPX Prime Alpha+",
+  "description": "Advanced 0DTE SPX Trading System with Gemini AI Integration and Local Storage.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
